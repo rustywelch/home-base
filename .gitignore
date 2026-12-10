@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Personal data file — keep it out of the repo by default.
+home-base.json

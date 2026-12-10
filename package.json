@@ -1,0 +1,21 @@
+{
+  "name": "home-base",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A personal foreman for your home: track assets, warranties, and maintenance, and get told what is due before it becomes a problem.",
+  "bin": {
+    "home-base": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^5.0.0"
+  }
+}
